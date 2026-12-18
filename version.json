@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "1.1",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.1-c17.apk",
+  "versionCode": 18,
+  "versionName": "1.11",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.11-c18.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.1-c17.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.11-c18.apk"
   ],
-  "notes": "1.1 单价与数量两格按三列对齐：单价对齐「长」，「数量」横跨「宽+高」，更好点也更好看"
+  "notes": "1.11 单价比并入损耗折叠（长边损耗/宽边损耗/单价各占三分之一）；数量单独占一行；清空按钮同时清掉数量"
 }
