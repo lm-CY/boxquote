@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.05",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.05-c12.apk",
+  "versionCode": 13,
+  "versionName": "1.06",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.06-c13.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.05-c12.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.06-c13.apk"
   ],
-  "notes": "1.05 损耗设置与「加入对比」之间留出更大间距，避免误触；去掉公式里多余的文字说明"
+  "notes": "1.06 面积行显示两位，单价行显示四位实际面积，价格怎么算出来的一目了然"
 }
