@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.07",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.07-c14.apk",
+  "versionCode": 15,
+  "versionName": "1.08",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.08-c15.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.07-c14.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.08-c15.apk"
   ],
-  "notes": "1.07 损耗设置移到常用型号下面，常用操作都集中在顶部"
+  "notes": "1.08 损耗设置和「清空尺寸」之间加 20px 间距，两个可点区域不再挨着"
 }
