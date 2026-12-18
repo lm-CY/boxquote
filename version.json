@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.06",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.06-c13.apk",
+  "versionCode": 14,
+  "versionName": "1.07",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.07-c14.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.06-c13.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.07-c14.apk"
   ],
-  "notes": "1.06 面积行显示两位，单价行显示四位实际面积，价格怎么算出来的一目了然"
+  "notes": "1.07 损耗设置移到常用型号下面，常用操作都集中在顶部"
 }
