@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.0-c7.apk",
+  "versionCode": 8,
+  "versionName": "1.01",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.01-c8.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.0-c7.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.01-c8.apk"
   ],
-  "notes": "纸箱报价 1.0（更新源已内置，打开自动检查）"
+  "notes": "1.01 修复：部分机型输入框被拉成单列、价格要下滑才能看到；新增底部常驻小计/合计显示"
 }
