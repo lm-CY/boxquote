@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "1.08",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.08-c15.apk",
+  "versionCode": 17,
+  "versionName": "1.1",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.1-c17.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.08-c15.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.1-c17.apk"
   ],
-  "notes": "1.08 损耗设置和「清空尺寸」之间加 20px 间距，两个可点区域不再挨着"
+  "notes": "1.1 单价与数量两格按三列对齐：单价对齐「长」，「数量」横跨「宽+高」，更好点也更好看"
 }
