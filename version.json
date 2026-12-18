@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.03",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.03-c10.apk",
+  "versionCode": 11,
+  "versionName": "1.04",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.04-c11.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.03-c10.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.04-c11.apk"
   ],
-  "notes": "1.03 常用型号移到最上面；损耗收进折叠栏；面积显示两位小数；单价四舍五入到分后再乘数量，总价不再差一两块"
+  "notes": "1.04 面积按实际值参与计算、界面只显示两位小数；单价取到分后直接乘数量"
 }
