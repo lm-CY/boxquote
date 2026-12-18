@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.02",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.02-c9.apk",
+  "versionCode": 10,
+  "versionName": "1.03",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.03-c10.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.02-c9.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.03-c10.apk"
   ],
-  "notes": "1.02 新增「清空尺寸」按钮：一键清掉长宽高，损耗、单价、数量保持不变，小屏输入更快"
+  "notes": "1.03 常用型号移到最上面；损耗收进折叠栏；面积显示两位小数；单价四舍五入到分后再乘数量，总价不再差一两块"
 }
