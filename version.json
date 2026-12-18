@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.01",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.01-c8.apk",
+  "versionCode": 9,
+  "versionName": "1.02",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.02-c9.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.01-c8.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.02-c9.apk"
   ],
-  "notes": "1.01 修复：部分机型输入框被拉成单列、价格要下滑才能看到；新增底部常驻小计/合计显示"
+  "notes": "1.02 新增「清空尺寸」按钮：一键清掉长宽高，损耗、单价、数量保持不变，小屏输入更快"
 }
