@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
+  "versionCode": 7,
   "versionName": "1.0",
-  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.0.apk",
+  "apkUrl": "https://raw.githubusercontent.com/lm-CY/boxquote/main/boxquote-v1.0-c7.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.0.apk"
+    "https://gcore.jsdelivr.net/gh/lm-CY/boxquote@main/boxquote-v1.0-c7.apk"
   ],
-  "notes": "纸箱报价 1.0（更新源已内置，无需填写地址）"
+  "notes": "纸箱报价 1.0（更新源已内置，打开自动检查）"
 }
